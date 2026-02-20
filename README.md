@@ -192,6 +192,6 @@ Pull requests and ideas are welcome.
 
 ## License
 
-MIT
+GNU
 
 Generated on 2026-02-20T11:12:29.673654
